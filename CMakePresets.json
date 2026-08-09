@@ -16,9 +16,9 @@
       "cacheVariables": {
         "CMAKE_CXX_FLAGS": "/EHsc /MP /W4 /external:anglebrackets /external:W0"
       },
-      "generator": "Visual Studio 17 2022",
-      "name": "vs2022-windows",
-      "toolset": "v143"
+      "generator": "Visual Studio 18 2026",
+      "name": "vs2026-windows",
+      "toolset": "v145"
     }
   ],
   "version": 4

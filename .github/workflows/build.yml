@@ -15,7 +15,7 @@ jobs:
       - name: Configure Helper
         shell: pwsh
         run: |
-          cmake --preset vs2022-windows "-DCMAKE_INSTALL_PREFIX=install"
+          cmake --preset vs2026-windows "-DCMAKE_INSTALL_PREFIX=install"
 
       - name: Build Helper
         run: cmake --build vsbuild --config RelWithDebInfo
