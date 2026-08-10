@@ -6,7 +6,7 @@ target_compile_definitions(helper PRIVATE UNICODE)
 # /W4 comes from the preset's CMAKE_CXX_FLAGS; helper is clean at it
 target_compile_options(helper PRIVATE "/WX")
 set_target_properties(helper PROPERTIES
-	CXX_STANDARD 20
+	CXX_STANDARD 23
 	LINK_FLAGS
 		"/MANIFESTUAC:\"level='requireAdministrator' uiAccess='false'\""
 )
