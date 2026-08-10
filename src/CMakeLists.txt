@@ -3,6 +3,8 @@ cmake_minimum_required(VERSION 3.16)
 add_executable(helper main.cpp privileges.cpp privileges.h)
 source_group(src FILES REGULAR_EXPRESSION ".*")
 target_compile_definitions(helper PRIVATE UNICODE)
+# /W4 comes from the preset's CMAKE_CXX_FLAGS; helper is clean at it
+target_compile_options(helper PRIVATE "/WX")
 set_target_properties(helper PROPERTIES
 	CXX_STANDARD 20
 	LINK_FLAGS
